@@ -47,11 +47,14 @@ jobs:
             dist/snake-light.svg
             dist/snake-dark.svg?palette=github-dark&color_snake=#7ee787
       # 生成した画像は output ブランチに置く（main の履歴を毎日の画像で埋めないため）
+      # snk は dist を root で作るので、書き込めるフォルダにコピーしてから git を使う
       - name: output ブランチに置く
-        working-directory: dist
         env:
           TOKEN: ${{ github.token }}
         run: |
+          mkdir output
+          cp dist/*.svg output/
+          cd output
           git init -q -b output
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
