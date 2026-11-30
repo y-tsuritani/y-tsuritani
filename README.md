@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tsuritani.dev">
-    <img src="./assets/banner.svg" width="100%" alt="$ whoami → Yuji Tsuritani / 釣谷 侑司 — Data Engineer / Engineering Manager @ Toyama, Japan" />
+    <img src="./assets/banner.svg" width="100%" alt="$ whoami → Yuji Tsuritani — Data Engineer / Engineering Manager @ Toyama, Japan" />
   </a>
 </p>
 
