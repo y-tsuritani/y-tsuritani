@@ -1,35 +1,19 @@
-### Hi there 👋
+## 釣谷 侑司 / Yuji Tsuritani
 
-## 👋 こんにちは！
+富山を拠点にするデータエンジニア / エンジニアリングマネージャーです。Databricks と Google Cloud でデータ基盤の設計・構築・移行をしていて、最近はセマンティックレイヤーの上で動く AI 分析エージェントづくりに取り組んでいます。
 
-私はデータエンジニアとして活動しています。特にデータ分析とAI・機械学習に興味を持っています。
+Data engineer and engineering manager based in Toyama, Japan, working on data platforms (Databricks / Google Cloud) and AI analytics agents.
 
-### 🛠 スキル
-- **プログラミング言語**: Python, SQL, HCL (Terraform)
-- **ツール**: Google Cloud Platform
-- **資格**: Google Cloud Professional Data Engineer
+- 🏢 株式会社ギックス リードデータエンジニア 兼 エンジニアリングマネージャー
+- ✈️ 株式会社富山エアポート Chief Data Officer（兼務）
 
-### 🏢 仕事
-現在はコンサルティング企業で、顧客企業のデータ分析基盤の構築と運用に携わっています。
+### Links
 
-### 🎯 目標
-個人開発で便利なアプリを作成し、情報発信を通じてキャリアを広げていきたいです。
+- 🌐 Portfolio: [tsuritani.dev](https://tsuritani.dev)
+- 📝 Zenn: [@kanaotto](https://zenn.dev/kanaotto)
+- 🐦 X: [@tsunotto](https://x.com/tsunotto)
+- 💼 LinkedIn: [Yuji Tsuritani](https://www.linkedin.com/in/yuji-tsuritani-877679399)
 
-### 🌱 成長中
-昨年未経験からデータエンジニアに転職し、1年が経ちました。まだまだ成長途中ですが、日々学びを深めています。
+### Tech
 
-## 統計情報
-
-### サマリー
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=y-tsuritani&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-### Pins
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=y-tsuritani&repo=zenn-scraps)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=y-tsuritani&repo=SlackChatbot_like_ChatGPT)](https://github.com/anuraghazra/github-readme-stats)
-
-### 言語情報
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=y-tsuritani)](https://github.com/anuraghazra/github-readme-stats)
+Python / SQL / Terraform / Databricks / Google Cloud (BigQuery) / AWS / GitHub Actions
