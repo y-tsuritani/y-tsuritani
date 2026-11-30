@@ -38,10 +38,10 @@ Data engineer and engineering manager based in Toyama, Japan, working on data pl
 ## `$ ls ./certifications`
 
 <p>
-  <img src="https://img.shields.io/badge/Databricks-ML_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Machine Learning Engineer Associate" />
-  <img src="https://img.shields.io/badge/Databricks-Data_Analyst_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Data Analyst Associate" />
-  <img src="https://img.shields.io/badge/Databricks-Generative_AI_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Generative AI Engineer Associate" />
-  <img src="https://img.shields.io/badge/Databricks-Data_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Data Engineer Associate" />
+  <a href="https://credentials.databricks.com/0ba2d832-a8ee-4630-b575-307826b4d481"><img src="https://img.shields.io/badge/Databricks-ML_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Machine Learning Engineer Associate" /></a>
+  <a href="https://credentials.databricks.com/3e081f5c-739a-4ad3-a9af-cb560aefb262"><img src="https://img.shields.io/badge/Databricks-Data_Analyst_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Data Analyst Associate" /></a>
+  <a href="https://credentials.databricks.com/9afd0707-b07a-4828-b98b-0d1ff5b54f0a"><img src="https://img.shields.io/badge/Databricks-Generative_AI_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Generative AI Engineer Associate" /></a>
+  <a href="https://credentials.databricks.com/8e425829-cb2b-4099-839e-2a4c1a081268"><img src="https://img.shields.io/badge/Databricks-Data_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks Certified Data Engineer Associate" /></a>
   <img src="https://img.shields.io/badge/Google_Cloud-Professional_Cloud_Architect-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Professional Cloud Architect" />
   <img src="https://img.shields.io/badge/Google_Cloud-Professional_Data_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Professional Data Engineer" />
 </p>
