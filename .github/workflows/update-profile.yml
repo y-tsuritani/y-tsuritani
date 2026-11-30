@@ -1,0 +1,60 @@
+name: Update profile
+
+on:
+  # 毎日 6:00（日本時間）に更新する
+  schedule:
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+
+# アクションはタグが書き換えられても影響を受けないよう、コミットの SHA で固定する
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  zenn:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - name: Zenn の最新記事を README に書き込む
+        run: node scripts/update-zenn.mjs
+      - name: 変更があればコミットする
+        run: |
+          if git diff --quiet README.md; then
+            echo "README に変更はありません"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m "Zenn の最新記事を更新"
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      # コントリビューションのグラフからヘビのアニメーションを作る
+      - uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg
+            dist/snake-dark.svg?palette=github-dark&color_snake=#7ee787
+      # 生成した画像は output ブランチに置く（main の履歴を毎日の画像で埋めないため）
+      - name: output ブランチに置く
+        working-directory: dist
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b output
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .
+          git commit -q -m "ヘビのアニメーションを更新"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
