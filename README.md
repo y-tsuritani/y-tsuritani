@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://tsuritani.dev"><img src="https://img.shields.io/badge/tsuritani.dev-0a0c10?style=for-the-badge&logo=astro&logoColor=7ee787" alt="Portfolio: tsuritani.dev" /></a>
   <a href="https://zenn.dev/kanaotto"><img src="https://img.shields.io/badge/Zenn-@kanaotto-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white" alt="Zenn: @kanaotto" /></a>
-  <a href="https://x.com/tsunotto"><img src="https://img.shields.io/badge/X-@tsunotto-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @tsunotto" /></a>
+  <a href="https://x.com/y_tsuritani"><img src="https://img.shields.io/badge/X-@tsunotto-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @y_tsuritani" /></a>
   <a href="https://www.linkedin.com/in/yuji-tsuritani-877679399"><img src="https://img.shields.io/badge/LinkedIn-Yuji_Tsuritani-0A66C2?style=for-the-badge" alt="LinkedIn: Yuji Tsuritani" /></a>
 </p>
 
