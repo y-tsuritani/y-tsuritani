@@ -49,11 +49,11 @@ Data engineer and engineering manager based in Toyama, Japan, working on data pl
 ## `$ tail -n 5 ./zenn`
 
 <!-- ZENN:START -->
-- 🧱 [キャッチアップに疲れたエンジニアへ　学びを 3 つの層で考える](https://zenn.dev/gixo/articles/engineer-learning-three-layers) <sub>2026-11-24 · ♥ 13</sub>
-- 🔍 [Claude Code をコンテナで隔離したあとに見直したもの：コネクター、トークン、許可の規則](https://zenn.dev/gixo/articles/claude-code-isolation-leaks) <sub>2026-11-20 · ♥ 8</sub>
-- 📦 [Apple container で Claude Code の隔離した作業環境を作る](https://zenn.dev/gixo/articles/claude-code-apple-container-setup) <sub>2026-11-19 · ♥ 11</sub>
-- 🧤 [Claude Code、コンテナで隔離してないのは出遅れ？今さらでも安全に隔離するために](https://zenn.dev/gixo/articles/claude-code-isolation-why) <sub>2026-11-18 · ♥ 11</sub>
-- 🐘 [Postgres の論理デコードは何をしてくれているのか：ClickHouse が物理WALで作り直した CDC を読む](https://zenn.dev/gixo/articles/postgres-logical-decoding-walshadow) <sub>2026-09-30 · ♥ 2</sub>
+- 🎤 [発表者が集まらない社内勉強会を作り直したら、発表が年4件から35件に増えた話](https://zenn.dev/gixo/articles/restart-internal-lightning-talks) <sub>2026-12-31 · ♥ 3</sub>
+- 🐾 [学べと言われて学ぶ人と、学ぶなと言われても学ぶ人は何が違うのか](https://zenn.dev/gixo/articles/serious-vs-learning-animal) <sub>2026-12-30 · ♥ 6</sub>
+- 📚 [データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊](https://zenn.dev/gixo/articles/oreilly-books-2026-reading-list) <sub>2026-12-29 · ♥ 6</sub>
+- 🗃️ [チャット履歴の置き場所に Lakebase を選ぶ：考えたことと、作って測ったこと](https://zenn.dev/gixo/articles/lakebase-chat-state-design-and-verification) <sub>2026-12-25 · ♥ 6</sub>
+- 🧱 [オントロジー、触ってみないとわからなくない？ OntoBricks で手を動かしてみる](https://zenn.dev/gixo/articles/databricks-ontobricks-ontology-intro) <sub>2026-12-03 · ♥ 21</sub>
 <!-- ZENN:END -->
 
 <sub>毎日 GitHub Actions で更新しています → <a href="https://zenn.dev/kanaotto">すべての記事を Zenn で見る</a></sub>
