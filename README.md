@@ -51,7 +51,7 @@ Data engineer and engineering manager based in Toyama, Japan, working on data pl
 <!-- ZENN:START -->
 - 🎤 [発表者が集まらない社内勉強会を作り直したら、発表が年4件から35件に増えた話](https://zenn.dev/gixo/articles/restart-internal-lightning-talks) <sub>2026-12-31 · ♥ 5</sub>
 - 🐾 [学べと言われて学ぶ人と、学ぶなと言われても学ぶ人は何が違うのか](https://zenn.dev/gixo/articles/serious-vs-learning-animal) <sub>2026-12-30 · ♥ 6</sub>
-- 📚 [データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊](https://zenn.dev/gixo/articles/oreilly-books-2026-reading-list) <sub>2026-12-29 · ♥ 7</sub>
+- 📚 [データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊](https://zenn.dev/gixo/articles/oreilly-books-2026-reading-list) <sub>2026-12-29 · ♥ 10</sub>
 - 🗃️ [チャット履歴の置き場所に Lakebase を選ぶ：考えたことと、作って測ったこと](https://zenn.dev/gixo/articles/lakebase-chat-state-design-and-verification) <sub>2026-12-25 · ♥ 7</sub>
 - 🧱 [オントロジー、触ってみないとわからなくない？ OntoBricks で手を動かしてみる](https://zenn.dev/gixo/articles/databricks-ontobricks-ontology-intro) <sub>2026-12-03 · ♥ 21</sub>
 <!-- ZENN:END -->
